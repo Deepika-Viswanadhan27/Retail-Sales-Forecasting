@@ -1,0 +1,7 @@
+pandas>=2.1
+numpy
+scikit-learn
+xgboost
+streamlit
+plotly
+openpyxl

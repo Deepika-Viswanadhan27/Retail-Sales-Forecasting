@@ -1,0 +1,4 @@
+model,MAE
+Baseline (3-month average),421.93222222222226
+Random Forest,482.46327179605925
+XGBoost,490.1006164550781

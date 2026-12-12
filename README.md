@@ -10,7 +10,6 @@ Predicts next month's product demand from shop transactions and lists what to re
 
 ## Dataset
 [Online Retail II, UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii).
-Download it and place `online_retail_II.xlsx` in a `data/` folder.
 
 ## Run
 ```bash
@@ -19,17 +18,12 @@ python train.py
 streamlit run app.py
 ```
 
-## Results
-Run `train.py`, then copy the values from `outputs/model_results.csv` here.
-
 | Model | MAE (units) |
 |---|---|
 | Baseline (3-month average) | |
 | Random Forest | |
 | XGBoost | |
 
-## Screenshots
-Add dashboard screenshots here.
 
 ## Limitations
 - Only about two years of data, so yearly seasonality is hard to learn
@@ -37,4 +31,4 @@ Add dashboard screenshots here.
 - Past sales can understate demand when an item was out of stock
 
 ## Author
-Papitha V, BCA
+Deepika V,CSE
